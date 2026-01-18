@@ -1,5 +1,6 @@
 import React from 'react'
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router';
 
 function Datafetching() {
     // javascript
@@ -35,6 +36,7 @@ function Datafetching() {
             <div className='containerr'>
                 {products.map(product => (
                     <div className='itemm' key={product.id}>
+                        <Link to={`/product/${product.id}`}>
                         <div className='pro-image'>
                             <img src={product.image} alt={product.title} />
                         </div>
@@ -44,6 +46,7 @@ function Datafetching() {
                             <p className='price'>${product.price}</p>
 
                         </div>
+                        </Link>
                     </div>
 
                 ))}

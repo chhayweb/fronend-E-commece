@@ -50,15 +50,15 @@ function RootLayout() {
       <div className='footer'>
 
       <div>
-      <p className='foot'>© Copyright © 2023 - MasterIT Store</p><br />
+      <p className='foot'>© Copyright © 2026 - MasterIT Store</p><br />
       <p className='foot'>Designed by KH Team</p>
       </div>
       <div className='foot-nav'>
         <nav>
           <Link to="/" className='link-nav'>Home</Link> 
-          <Link to="/product" className='link-nav'>Product</Link> 
-          <Link to="/contact" className='link-nav'>Contact</Link> 
+          <Link to="/contact" className='link-nav'>Contact Us</Link> 
           <Link to="/about" className='link-nav'>About</Link>
+          <Link to="/term" className='link-nav'>Term and conditional</Link>
         </nav>
       </div>
     </div>  

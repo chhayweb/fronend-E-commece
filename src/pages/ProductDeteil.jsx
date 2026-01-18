@@ -50,7 +50,7 @@ function ProductDetail() {
         return <h1>{error}</h1>
     }
     if (isLoading) {
-        return <h1>សូមធ្វើការរង់ចាំ...</h1>
+        return <h1 className='waiting'>សូមធ្វើការរង់ចាំ...</h1>
     }
 
 
@@ -65,12 +65,15 @@ function ProductDetail() {
             <div className='productinfo'>
                 <h2>{product.title}</h2>
                 <h3>Price: ${product.price}</h3>
+                <div className='count-and-cart'>
                 <div className='count'>
-                    <span onClick={decrement}> - </span>
+                    <span onClick={decrement} className='spc'> - </span>
                     <span>{count}</span>
-                    <span onClick={increment}> + </span>
+                    <span onClick={increment} className='spc'> + </span>
+
                 </div>
                 <button className='btn1'>Add to Cart</button>
+                </div>
                 <p>{product.description}</p>
 
             </div>
